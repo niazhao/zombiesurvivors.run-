@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play Zombie Survivors online — a thrilling survival game where you battle endless waves of monsters. Survive, upgrade, and dominate the battlefield.">
+  <title>Zombie Survivors - Official Online Game</title>
+  <link rel="canonical" href="https://zombiesurvivors.run">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+  
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-gray-900">Zombie Survivors</h1>
+      <nav>
+        <a href="#about" class="text-blue-600 hover:text-blue-800 mx-2">About</a>
+        <a href="#gameplay" class="text-blue-600 hover:text-blue-800 mx-2">Gameplay</a>
+        <a href="#features" class="text-blue-600 hover:text-blue-800 mx-2">Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-gray-100 to-white py-12 text-center">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-semibold text-gray-900 mb-4">Survive the Endless Zombie Waves</h2>
+      <p class="text-lg text-gray-600 mb-6">
+        Fight, upgrade, and outlast — Zombie Survivors is the ultimate survival challenge.
+      </p>
+      <a href="#play" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700 transition">Play Now</a>
+    </div>
+  </section>
+
+  <!-- Game Iframe -->
+  <section id="play" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-gray-900 mb-4">Play Zombie Survivors Online</h2>
+    <div class="aspect-w-16 aspect-h-9 w-full rounded-2xl overflow-hidden shadow-lg">
+      <iframe 
+        src="https://cloud.onlinegames.io/games/2025/unity/monster-survivors/index-og.html" 
+        class="w-full h-[600px] md:h-[720px] border-0" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-gray-900 mb-4">About Zombie Survivors</h2>
+    <p class="text-gray-700 leading-relaxed">
+      Zombie Survivors is a fast-paced survival game where players must withstand endless waves of zombies. 
+      Armed with simple weapons at first, you must upgrade, strategize, and adapt as the undead horde grows stronger with every wave. 
+      The game challenges your reflexes, endurance, and tactical skills.
+    </p>
+  </section>
+
+  <!-- Gameplay -->
+  <section id="gameplay" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-gray-900 mb-4">Gameplay Overview</h2>
+    <ul class="list-disc list-inside text-gray-700 space-y-2">
+      <li>Start with a basic weapon and eliminate approaching zombies.</li>
+      <li>Collect experience and upgrade your skills during the battle.</li>
+      <li>Survive as long as possible — waves never end, they only grow harder.</li>
+      <li>Balance attack, defense, and movement to maximize survival time.</li>
+    </ul>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="max-w-5xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-gray-900 mb-4">Key Features</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-blue-600 mb-2">Endless Survival</h3>
+        <p class="text-gray-700">Face infinite waves of zombies that become more powerful over time.</p>
+      </div>
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-blue-600 mb-2">Upgrades & Power-ups</h3>
+        <p class="text-gray-700">Unlock new abilities and stronger weapons to stay alive longer.</p>
+      </div>
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-blue-600 mb-2">Cross-Platform Play</h3>
+        <p class="text-gray-700">Seamless gameplay experience on both desktop and mobile devices.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 py-6 mt-12 text-center text-gray-600 text-sm">
+    © 2025 Zombie Survivors. All rights reserved. | <a href="https://zombiesurvivors.run" class="text-blue-600 hover:text-blue-800">Official Website</a>
+  </footer>
+
+</body>
+</html>
